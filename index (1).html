@@ -1,0 +1,1771 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deep Roots Psychotherapy | Sex Therapy in Salt Lake City, Utah</title>
+<meta name="description" content="Deep Roots Psychotherapy is a private practice led by Maria Skedros, LCSW, AASECT Certified Sex Therapist. Compassionate, evidence-based care for individuals and couples in Salt Lake City." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=DM+Sans:opsz,wght@9..40,300..700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --cream: #f0e6d4;
+  --cream-soft: #f5ecdb;
+  --cream-light: #faf3e6;
+  --ivory: #fffaf0;
+  --forest: #243329;
+  --forest-deep: #15201a;
+  --forest-mid: #324a3c;
+  --sage: #8a9c87;
+  --sage-soft: #b8c4b3;
+  --terracotta: #b85c3f;
+  --terracotta-deep: #8f4429;
+  --gold: #b89456;
+  --gold-soft: #d4b485;
+  --ink: #1f1812;
+  --ink-soft: #4a3d33;
+  --ink-mute: #6b5d51;
+  --rule: #d8c9b0;
+  --max: 1320px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+::selection { background: var(--forest); color: var(--cream-light); }
+
+/* ---------- Typography ---------- */
+.serif {
+  font-family: 'Fraunces', Georgia, serif;
+  font-feature-settings: "ss01", "ss02";
+  letter-spacing: -0.01em;
+}
+.italic { font-style: italic; }
+.eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+
+/* ---------- Layout helpers ---------- */
+.container { max-width: var(--max); margin: 0 auto; padding: 0 32px; }
+.container-narrow { max-width: 880px; margin: 0 auto; padding: 0 32px; }
+.section { padding: 120px 0; position: relative; }
+.section-tight { padding: 80px 0; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 280ms cubic-bezier(.2,.7,.2,1);
+  white-space: nowrap;
+}
+.btn-primary { background: var(--forest); color: var(--cream-light); }
+.btn-primary:hover { background: var(--forest-deep); transform: translateY(-1px); }
+.btn-ghost {
+  background: transparent;
+  color: var(--forest);
+  border-color: var(--forest);
+}
+.btn-ghost:hover { background: var(--forest); color: var(--cream-light); }
+.btn-terra { background: var(--terracotta); color: var(--cream-light); }
+.btn-terra:hover { background: var(--terracotta-deep); }
+.btn .arrow {
+  display: inline-block;
+  transition: transform 280ms;
+}
+.btn:hover .arrow { transform: translateX(4px); }
+
+/* ---------- Top Nav ---------- */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 0;
+  background: rgba(240, 230, 212, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 280ms;
+}
+.nav.scrolled { border-bottom-color: var(--rule); }
+.nav-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.nav-logo img { width: 38px; height: 38px; border-radius: 50%; }
+.nav-logo .name {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  color: var(--forest);
+}
+.nav-logo .name em {
+  font-style: italic;
+  font-weight: 400;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+  position: relative;
+  padding: 4px 0;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: var(--forest);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 280ms;
+}
+.nav-links a:hover::after { transform: scaleX(1); }
+.nav-cta {
+  padding: 11px 22px;
+  font-size: 12px;
+}
+.menu-btn { display: none; background: transparent; border: 0; cursor: pointer; padding: 8px; }
+.menu-btn span {
+  display: block;
+  width: 24px; height: 1.5px;
+  background: var(--forest);
+  margin: 6px 0;
+  transition: all 280ms;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 180px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 90% 20%, rgba(184, 92, 63, 0.07), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 10% 80%, rgba(138, 156, 135, 0.12), transparent 60%);
+  pointer-events: none;
+}
+.hero-grid {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+}
+.hero-copy { position: relative; z-index: 2; }
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.hero-eyebrow .dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  display: inline-block;
+}
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(44px, 6.4vw, 96px);
+  font-weight: 300;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  color: var(--forest-deep);
+  margin-bottom: 32px;
+}
+.hero h1 em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--terracotta-deep);
+}
+.hero h1 .underline {
+  position: relative;
+  display: inline-block;
+}
+.hero h1 .underline::after {
+  content: "";
+  position: absolute;
+  left: 2%; right: 2%;
+  bottom: 0.05em;
+  height: 0.18em;
+  background: var(--gold-soft);
+  z-index: -1;
+  border-radius: 2px;
+}
+.hero-sub {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 520px;
+  margin-bottom: 40px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.hero-trust {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 40px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--ink-mute);
+}
+.hero-trust span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.hero-trust span::before {
+  content: "";
+  width: 4px; height: 4px;
+  background: var(--terracotta);
+  border-radius: 50%;
+}
+
+/* Hero photo */
+.hero-photo {
+  position: relative;
+  align-self: center;
+}
+.hero-photo .frame {
+  position: relative;
+  aspect-ratio: 4/5;
+  border-radius: 4px;
+  overflow: hidden;
+  z-index: 2;
+  box-shadow:
+    0 30px 60px -20px rgba(36, 51, 41, 0.25),
+    0 1px 3px rgba(36, 51, 41, 0.05);
+}
+.hero-photo .frame img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.hero-photo .block {
+  position: absolute;
+  width: 84%;
+  height: 88%;
+  background: var(--sage-soft);
+  border-radius: 4px;
+  bottom: -28px;
+  right: -28px;
+  z-index: 1;
+  opacity: 0.85;
+}
+.hero-photo .stamp {
+  position: absolute;
+  top: -28px;
+  left: -28px;
+  width: 130px;
+  height: 130px;
+  background: var(--ivory);
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  z-index: 3;
+  box-shadow: 0 12px 30px -12px rgba(36, 51, 41, 0.2);
+  transform: rotate(-8deg);
+}
+.hero-photo .stamp-inner {
+  font-family: 'Fraunces', serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forest);
+  line-height: 1.3;
+  padding: 0 14px;
+}
+.hero-photo .stamp-inner em {
+  display: block;
+  font-style: italic;
+  font-size: 24px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--terracotta-deep);
+  margin: 6px 0 4px;
+}
+
+/* ---------- Marquee credentials ---------- */
+.marquee {
+  background: var(--forest);
+  color: var(--cream-light);
+  padding: 22px 0;
+  overflow: hidden;
+  position: relative;
+  border-top: 1px solid var(--forest-deep);
+  border-bottom: 1px solid var(--forest-deep);
+}
+.marquee-track {
+  display: flex;
+  gap: 64px;
+  animation: marquee 38s linear infinite;
+  white-space: nowrap;
+}
+.marquee-item {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+  gap: 64px;
+}
+.marquee-item::after {
+  content: "\2756";
+  color: var(--gold-soft);
+  font-style: normal;
+}
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* ---------- Welcome / Letter ---------- */
+.welcome {
+  background: var(--cream);
+  position: relative;
+}
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 100px;
+  align-items: start;
+}
+.welcome-label {
+  position: sticky;
+  top: 140px;
+  font-family: 'Fraunces', serif;
+  font-size: 13px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+.welcome-label::before {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  height: 1px;
+  background: var(--ink-mute);
+  vertical-align: middle;
+  margin-right: 14px;
+}
+.welcome h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(32px, 4vw, 56px);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+  margin-bottom: 36px;
+}
+.welcome h2 em { font-style: italic; color: var(--terracotta-deep); }
+.welcome p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: 24px;
+}
+.welcome p:first-letter {
+  font-family: 'Fraunces', serif;
+  font-size: 4em;
+  float: left;
+  line-height: 0.85;
+  margin: 0.05em 0.12em 0 0;
+  color: var(--terracotta-deep);
+  font-weight: 300;
+}
+.signature {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.signature-name {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 28px;
+  color: var(--forest-deep);
+}
+.signature-title {
+  font-size: 13px;
+  color: var(--ink-mute);
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Issues / Who we help ---------- */
+.issues {
+  background: var(--forest);
+  color: var(--cream-light);
+  position: relative;
+  overflow: hidden;
+}
+.issues::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 50% at 100% 0%, rgba(184, 92, 63, 0.15), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 0% 100%, rgba(138, 156, 135, 0.1), transparent 70%);
+  pointer-events: none;
+}
+.issues-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: end;
+  margin-bottom: 80px;
+  position: relative;
+}
+.issues-head h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.issues-head h2 em { font-style: italic; color: var(--gold-soft); }
+.issues-head p {
+  font-size: 18px;
+  line-height: 1.65;
+  color: rgba(245, 236, 219, 0.75);
+  max-width: 460px;
+}
+.issues-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  border-top: 1px solid rgba(245, 236, 219, 0.18);
+  position: relative;
+}
+.issue {
+  padding: 40px 32px;
+  border-bottom: 1px solid rgba(245, 236, 219, 0.18);
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  position: relative;
+  cursor: default;
+  transition: background 320ms;
+}
+.issue:nth-child(odd) { border-right: 1px solid rgba(245, 236, 219, 0.18); }
+.issue:hover { background: rgba(245, 236, 219, 0.04); }
+.issue-num {
+  font-family: 'Fraunces', serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--gold-soft);
+  letter-spacing: 0.04em;
+  min-width: 32px;
+  padding-top: 6px;
+}
+.issue-body h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  color: var(--cream-light);
+}
+.issue-body p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(245, 236, 219, 0.7);
+}
+
+/* ---------- About Maria ---------- */
+.about {
+  background: var(--cream-soft);
+  position: relative;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+.about-photo-wrap {
+  position: sticky;
+  top: 120px;
+}
+.about-photo {
+  position: relative;
+  aspect-ratio: 4/5;
+  background: var(--sage-soft);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(36, 51, 41, 0.2);
+}
+.about-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  filter: contrast(1.02) saturate(0.95);
+}
+.about-meta {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.about-meta-item {
+  padding: 18px 20px;
+  background: var(--ivory);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+.about-meta-item .label {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-bottom: 6px;
+}
+.about-meta-item .value {
+  font-family: 'Fraunces', serif;
+  font-size: 16px;
+  color: var(--forest-deep);
+  line-height: 1.3;
+}
+.about-text h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(32px, 4.4vw, 64px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+  margin-bottom: 32px;
+}
+.about-text h2 em { font-style: italic; color: var(--terracotta-deep); }
+.about-text > .eyebrow { margin-bottom: 18px; display: block; }
+.about-text p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin-bottom: 22px;
+}
+.about-text strong {
+  color: var(--forest-deep);
+  font-weight: 500;
+}
+.creds-list {
+  margin-top: 36px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.creds-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px dashed var(--rule);
+}
+.creds-list li:last-child { border-bottom: 0; }
+.creds-list .icon {
+  width: 28px; height: 28px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  color: var(--cream-light);
+  display: grid;
+  place-items: center;
+  font-family: 'Fraunces', serif;
+  font-size: 13px;
+  font-style: italic;
+}
+.creds-list .text {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.creds-list .text strong {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 17px;
+  display: block;
+  margin-bottom: 2px;
+  color: var(--forest-deep);
+}
+
+/* ---------- Approach ---------- */
+.approach {
+  background: var(--cream);
+}
+.approach-head {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 80px;
+}
+.approach-head h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+  margin: 18px 0 28px;
+}
+.approach-head h2 em { font-style: italic; color: var(--terracotta-deep); }
+.approach-head p {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 600px;
+  margin: 0 auto;
+}
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.pillar {
+  padding: 40px 32px;
+  background: var(--ivory);
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+  position: relative;
+  transition: transform 320ms, box-shadow 320ms;
+}
+.pillar:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 40px -20px rgba(36, 51, 41, 0.18);
+}
+.pillar-num {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 56px;
+  font-weight: 300;
+  line-height: 1;
+  color: var(--terracotta);
+  opacity: 0.5;
+  margin-bottom: 12px;
+}
+.pillar h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--forest-deep);
+  margin-bottom: 14px;
+}
+.pillar p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+/* ---------- Services ---------- */
+.services {
+  background: var(--cream-light);
+  border-top: 1px solid var(--rule);
+}
+.services-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: end;
+  margin-bottom: 64px;
+}
+.services-head h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+}
+.services-head h2 em { font-style: italic; color: var(--terracotta-deep); }
+.services-head p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 460px;
+}
+.svc-list {
+  border-top: 1px solid var(--forest);
+}
+.svc-row {
+  display: grid;
+  grid-template-columns: 80px 1.4fr 2fr 0.8fr;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--rule);
+  transition: padding 320ms, background 320ms;
+  position: relative;
+}
+.svc-row:hover {
+  background: rgba(184, 92, 63, 0.03);
+  padding-left: 12px;
+  padding-right: 12px;
+}
+.svc-row::after {
+  content: "\2192";
+  position: absolute;
+  right: 0;
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  color: var(--forest);
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 320ms;
+}
+.svc-row:hover::after { opacity: 1; transform: translateX(0); }
+.svc-num {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--ink-mute);
+  letter-spacing: 0.04em;
+}
+.svc-name {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--forest-deep);
+  line-height: 1.15;
+}
+.svc-desc {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.svc-price {
+  font-family: 'Fraunces', serif;
+  font-size: 20px;
+  color: var(--terracotta-deep);
+  text-align: right;
+  font-weight: 400;
+}
+.svc-price small {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-top: 4px;
+}
+
+/* ---------- Testimonials ---------- */
+.testimonials {
+  background: var(--forest-deep);
+  color: var(--cream-light);
+  position: relative;
+  overflow: hidden;
+}
+.testimonials::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 80% 30%, rgba(184, 92, 63, 0.12), transparent 65%),
+    radial-gradient(ellipse 50% 60% at 20% 70%, rgba(138, 156, 135, 0.08), transparent 65%);
+  pointer-events: none;
+}
+.testimonials-head {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+}
+.testimonials-head h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(36px, 5vw, 72px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 16px 0 20px;
+}
+.testimonials-head h2 em { font-style: italic; color: var(--gold-soft); }
+.testimonials-head p {
+  font-size: 17px;
+  color: rgba(245, 236, 219, 0.7);
+  max-width: 540px;
+  margin: 0 auto;
+}
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  position: relative;
+}
+.testimonial {
+  padding: 48px 40px;
+  background: rgba(245, 236, 219, 0.04);
+  border: 1px solid rgba(245, 236, 219, 0.12);
+  border-radius: 4px;
+  position: relative;
+  transition: background 320ms, transform 320ms;
+}
+.testimonial:hover {
+  background: rgba(245, 236, 219, 0.07);
+  transform: translateY(-2px);
+}
+.testimonial.featured {
+  grid-column: span 2;
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: var(--cream-light);
+}
+.testimonial.featured:hover { background: var(--terracotta-deep); }
+.testimonial .quote-mark {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 80px;
+  line-height: 1;
+  color: var(--gold-soft);
+  margin-bottom: -20px;
+  display: block;
+}
+.testimonial.featured .quote-mark { color: rgba(255, 250, 240, 0.55); }
+.testimonial blockquote {
+  font-family: 'Fraunces', serif;
+  font-size: 21px;
+  font-weight: 300;
+  line-height: 1.45;
+  letter-spacing: -0.005em;
+  margin-bottom: 28px;
+}
+.testimonial.featured blockquote {
+  font-size: 26px;
+}
+.testimonial cite {
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-top: 1px solid rgba(245, 236, 219, 0.18);
+  padding-top: 20px;
+}
+.testimonial.featured cite { border-top-color: rgba(255, 250, 240, 0.3); }
+.cite-mark {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--forest-deep);
+  display: grid;
+  place-items: center;
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 17px;
+}
+.testimonial.featured .cite-mark {
+  background: var(--cream-light);
+  color: var(--terracotta-deep);
+}
+.cite-name {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 18px;
+}
+.cite-title {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: rgba(245, 236, 219, 0.55);
+  margin-top: 2px;
+}
+.testimonial.featured .cite-title { color: rgba(255, 250, 240, 0.75); }
+
+/* ---------- FAQ ---------- */
+.faq {
+  background: var(--cream);
+}
+.faq-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+.faq-side { position: sticky; top: 140px; }
+.faq-side h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(32px, 4.2vw, 56px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+  margin: 16px 0 28px;
+}
+.faq-side h2 em { font-style: italic; color: var(--terracotta-deep); }
+.faq-side p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-bottom: 32px;
+}
+.faq-list { border-top: 1px solid var(--rule); }
+.faq-item {
+  border-bottom: 1px solid var(--rule);
+  padding: 28px 0;
+  cursor: pointer;
+}
+.faq-q {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--forest-deep);
+  align-items: flex-start;
+}
+.faq-q .toggle {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--forest);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 4px;
+  position: relative;
+  transition: background 280ms, color 280ms, transform 320ms;
+}
+.faq-q .toggle::before,
+.faq-q .toggle::after {
+  content: "";
+  position: absolute;
+  background: var(--forest);
+  transition: opacity 280ms;
+}
+.faq-q .toggle::before { width: 10px; height: 1.5px; }
+.faq-q .toggle::after { width: 1.5px; height: 10px; }
+.faq-item[open] .toggle {
+  background: var(--forest);
+  transform: rotate(180deg);
+}
+.faq-item[open] .toggle::before { background: var(--cream-light); }
+.faq-item[open] .toggle::after { opacity: 0; }
+.faq-a {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  padding-top: 16px;
+  max-width: 620px;
+}
+
+/* ---------- Final CTA ---------- */
+.cta {
+  background: var(--cream);
+  padding: 100px 0 120px;
+}
+.cta-card {
+  background: var(--terracotta);
+  color: var(--cream-light);
+  padding: 80px 64px;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+.cta-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 100%, rgba(255, 250, 240, 0.15), transparent 70%),
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0, 0, 0, 0.08), transparent 70%);
+  pointer-events: none;
+}
+.cta-card .eyebrow {
+  color: var(--cream-light);
+  opacity: 0.75;
+}
+.cta-card h2 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(36px, 5.5vw, 80px);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 20px 0 28px;
+  position: relative;
+}
+.cta-card h2 em {
+  font-style: italic;
+  color: var(--cream-light);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+  text-decoration-color: rgba(255, 250, 240, 0.5);
+}
+.cta-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 auto 40px;
+  max-width: 560px;
+  opacity: 0.92;
+  position: relative;
+}
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  position: relative;
+}
+.cta-card .btn-primary {
+  background: var(--cream-light);
+  color: var(--terracotta-deep);
+}
+.cta-card .btn-primary:hover { background: var(--ivory); color: var(--forest-deep); }
+.cta-card .btn-ghost {
+  border-color: var(--cream-light);
+  color: var(--cream-light);
+}
+.cta-card .btn-ghost:hover { background: var(--cream-light); color: var(--terracotta-deep); }
+
+/* ---------- Footer ---------- */
+.footer {
+  background: var(--forest-deep);
+  color: var(--cream-soft);
+  padding: 80px 0 32px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 60px;
+}
+.footer-brand img {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.footer-brand .name {
+  font-family: 'Fraunces', serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 12px;
+  color: var(--cream-light);
+}
+.footer-brand .name em { font-style: italic; }
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(245, 236, 219, 0.65);
+  max-width: 320px;
+}
+.footer-col h4 {
+  font-family: 'Fraunces', serif;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--gold-soft);
+  margin-bottom: 18px;
+}
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 10px; }
+.footer-col a {
+  font-size: 14px;
+  color: rgba(245, 236, 219, 0.7);
+  transition: color 220ms;
+}
+.footer-col a:hover { color: var(--cream-light); }
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(245, 236, 219, 0.7);
+}
+.footer-bottom {
+  padding-top: 32px;
+  border-top: 1px solid rgba(245, 236, 219, 0.12);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: rgba(245, 236, 219, 0.5);
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Animations ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 800ms cubic-bezier(.2,.7,.2,1), transform 800ms cubic-bezier(.2,.7,.2,1);
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 700ms cubic-bezier(.2,.7,.2,1), transform 700ms cubic-bezier(.2,.7,.2,1);
+}
+.reveal-stagger.in > *:nth-child(1) { transition-delay: 0ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(2) { transition-delay: 80ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(3) { transition-delay: 160ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(4) { transition-delay: 240ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(5) { transition-delay: 320ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(6) { transition-delay: 400ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(7) { transition-delay: 480ms; opacity: 1; transform: translateY(0); }
+.reveal-stagger.in > *:nth-child(8) { transition-delay: 560ms; opacity: 1; transform: translateY(0); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 60px; }
+  .hero-photo { max-width: 460px; margin: 0 auto; }
+  .welcome-grid { grid-template-columns: 1fr; gap: 40px; }
+  .welcome-label { position: static; }
+  .about-grid { grid-template-columns: 1fr; gap: 60px; }
+  .about-photo-wrap { position: static; max-width: 460px; }
+  .pillars { grid-template-columns: 1fr; }
+  .services-head, .issues-head { grid-template-columns: 1fr; gap: 32px; align-items: start; }
+  .svc-row { grid-template-columns: 60px 1fr; row-gap: 8px; padding: 24px 0; }
+  .svc-row .svc-num { grid-row: span 2; }
+  .svc-row .svc-desc { grid-column: 2; }
+  .svc-row .svc-price { grid-column: 2; text-align: left; }
+  .testimonial.featured { grid-column: span 1; }
+  .testimonial-grid { grid-template-columns: 1fr; }
+  .faq-grid { grid-template-columns: 1fr; gap: 40px; }
+  .faq-side { position: static; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .section { padding: 80px 0; }
+  body { font-size: 16px; }
+  .nav-links { display: none; }
+  .menu-btn { display: block; }
+  .container, .nav-inner, .hero-grid { padding: 0 22px; }
+  .hero { padding: 140px 0 60px; }
+  .hero-photo .stamp { width: 100px; height: 100px; top: -16px; left: -16px; }
+  .hero-photo .stamp-inner { font-size: 9px; }
+  .hero-photo .stamp-inner em { font-size: 18px; }
+  .hero-trust { gap: 14px 24px; font-size: 11px; }
+  .issues-list { grid-template-columns: 1fr; }
+  .issue:nth-child(odd) { border-right: 0; }
+  .issue { padding: 28px 0; gap: 18px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .cta-card { padding: 56px 28px; }
+  .testimonial { padding: 36px 24px; }
+  .testimonial blockquote { font-size: 18px; }
+  .testimonial.featured blockquote { font-size: 21px; }
+  .marquee-item { font-size: 17px; gap: 40px; }
+  .marquee-track { gap: 40px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============== NAV ============== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#top">
+      <img src="logo.jpg" alt="Deep Roots Psychotherapy logo" />
+      <span class="name">Deep Roots <em>Psychotherapy</em></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#book" class="btn btn-primary nav-cta">Book Consultation</a>
+    <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ============== HERO ============== -->
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-copy reveal">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        <span class="eyebrow">Sex Therapy &middot; Salt Lake City, Utah</span>
+      </div>
+      <h1 class="serif">
+        Sexual health is <em class="italic">health.</em><br />
+        And you deserve <span class="underline">all of it.</span>
+      </h1>
+      <p class="hero-sub">
+        Compassionate, evidence-based sex therapy for individuals and couples. A judgment-free space to work through desire, intimacy, identity, religious shame, and everything in between.
+      </p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-primary">
+          Schedule a Free Consultation
+          <span class="arrow">&rarr;</span>
+        </a>
+        <a href="#assessment" class="btn btn-ghost">Take the 2-Minute Assessment</a>
+      </div>
+      <div class="hero-trust">
+        <span>AASECT Certified Sex Therapist</span>
+        <span>LCSW, MSW</span>
+        <span>U of U Faculty</span>
+        <span>PRATI Certified</span>
+      </div>
+    </div>
+    <div class="hero-photo reveal" style="transition-delay: 200ms;">
+      <div class="block"></div>
+      <div class="frame">
+        <img src="maria.jpg" alt="Maria Skedros, founder of Deep Roots Psychotherapy" />
+      </div>
+      <div class="stamp">
+        <div class="stamp-inner">
+          Founded by<em>Maria</em>Skedros, LCSW
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== MARQUEE ============== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Sex-positive</span>
+    <span class="marquee-item">Trauma-informed</span>
+    <span class="marquee-item">LGBTQIA+ affirming</span>
+    <span class="marquee-item">Kink-aware</span>
+    <span class="marquee-item">Religious recovery</span>
+    <span class="marquee-item">Gottman-trained</span>
+    <span class="marquee-item">EFT</span>
+    <span class="marquee-item">Sex-positive</span>
+    <span class="marquee-item">Trauma-informed</span>
+    <span class="marquee-item">LGBTQIA+ affirming</span>
+    <span class="marquee-item">Kink-aware</span>
+    <span class="marquee-item">Religious recovery</span>
+    <span class="marquee-item">Gottman-trained</span>
+    <span class="marquee-item">EFT</span>
+  </div>
+</div>
+
+<!-- ============== WELCOME / LETTER ============== -->
+<section class="welcome section">
+  <div class="container">
+    <div class="welcome-grid">
+      <div class="welcome-label reveal">A Letter From Maria</div>
+      <div class="welcome-text reveal">
+        <h2 class="serif">
+          You are not broken. You are not <em>alone.</em> And whatever brought you here, it is welcome here.
+        </h2>
+        <p>
+          Most of us reached adulthood without ever being given a clear, shame-free understanding of our bodies, our desires, or our relationships. We were handed silence, mixed messages, or rules that did not fit who we actually are. And then we wondered why intimacy felt complicated.
+        </p>
+        <p>
+          At Deep Roots, we work together to untangle that. Whether you are navigating mismatched desire with a partner, healing from sexual trauma, recovering from purity culture, exploring your identity, or simply wanting a richer relationship with your own body, you will find a steady, curious, evidence-based partner in this work.
+        </p>
+        <p>
+          Therapy here is collaborative, paced to you, and rooted in the belief that you already carry the wisdom you need. My job is to help you hear it.
+        </p>
+        <div class="signature">
+          <div>
+            <div class="signature-name">Maria Skedros</div>
+            <div class="signature-title">LCSW, AASECT Certified Sex Therapist</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ISSUES ============== -->
+<section class="issues section" id="who">
+  <div class="container">
+    <div class="issues-head reveal">
+      <h2 class="serif">
+        You might be <em>here</em> because&hellip;
+      </h2>
+      <p>Whatever you walked in with, it likely fits one of these. None of it is unusual. None of it is too much. And all of it is workable.</p>
+    </div>
+    <div class="issues-list reveal-stagger">
+      <div class="issue">
+        <span class="issue-num">01</span>
+        <div class="issue-body">
+          <h3 class="serif">Mismatched desire</h3>
+          <p>One of you wants more, one wants less, and the conversation about it has stopped feeling safe.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">02</span>
+        <div class="issue-body">
+          <h3 class="serif">Religious or purity-culture shame</h3>
+          <p>What you were taught about sex, your body, or your worth is still showing up in your life, and you are ready to write a new story.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">03</span>
+        <div class="issue-body">
+          <h3 class="serif">Performance anxiety, ED, or pain</h3>
+          <p>Erectile difficulties, premature or delayed ejaculation, painful sex, or anxiety that has started to feel bigger than the moment.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">04</span>
+        <div class="issue-body">
+          <h3 class="serif">Disconnection from your own body</h3>
+          <p>Difficulty experiencing pleasure, body shame, numbness, or a sense that something between you and your body has gone quiet.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">05</span>
+        <div class="issue-body">
+          <h3 class="serif">Identity, orientation, or relationship structure</h3>
+          <p>Questions about gender, sexuality, kink, or non-traditional relationship structures, in a space that affirms all of who you are.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">06</span>
+        <div class="issue-body">
+          <h3 class="serif">After sexual trauma</h3>
+          <p>Reclaiming intimacy and pleasure after assault, abuse, or coercion, at your pace, on your terms.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">07</span>
+        <div class="issue-body">
+          <h3 class="serif">Couples in transition</h3>
+          <p>Communication that has worn thin, intimacy after kids, infidelity recovery, or rebuilding trust through a hard chapter.</p>
+        </div>
+      </div>
+      <div class="issue">
+        <span class="issue-num">08</span>
+        <div class="issue-body">
+          <h3 class="serif">Anxiety, depression, life transitions</h3>
+          <p>The mental health work that runs alongside (and often underneath) sexual concerns. We treat the whole person.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo-wrap reveal">
+        <div class="about-photo">
+          <img src="maria.jpg" alt="Maria Skedros" />
+        </div>
+        <div class="about-meta">
+          <div class="about-meta-item">
+            <div class="label">Years in Practice</div>
+            <div class="value">20+</div>
+          </div>
+          <div class="about-meta-item">
+            <div class="label">Faculty Role</div>
+            <div class="value">University of Utah</div>
+          </div>
+          <div class="about-meta-item">
+            <div class="label">Certifications</div>
+            <div class="value">AASECT &middot; PRATI</div>
+          </div>
+          <div class="about-meta-item">
+            <div class="label">License</div>
+            <div class="value">LCSW, MSW</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">Meet The Founder</span>
+        <h2 class="serif">
+          Maria <em>Skedros,</em> LCSW, CST
+        </h2>
+        <p>
+          Maria is one of a small handful of <strong>AASECT Certified Sex Therapists</strong> in the state of Utah. She holds a Master of Social Work, is a Licensed Clinical Social Worker, and serves as an <strong>Assistant Professor at the University of Utah</strong>, where she trains the next generation of clinicians in sexual health and trauma-informed care.
+        </p>
+        <p>
+          Her practice is built on more than two decades of work alongside individuals and couples navigating some of life's most personal questions. She lectures nationally on sexual health, religious deconstruction, and intimacy after trauma, and she is regularly referred to by physicians and faith-transition specialists across the Intermountain West.
+        </p>
+        <p>
+          Maria is also certified in <strong>Ketamine-Assisted Psychotherapy</strong> through PRATI and trained in Yoga Nidra and iRest&reg; for nervous-system-based healing. She works with all genders, orientations, relationship structures, and faith backgrounds.
+        </p>
+        <ul class="creds-list">
+          <li>
+            <span class="icon">A</span>
+            <span class="text">
+              <strong>AASECT Certified Sex Therapist</strong>
+              The gold-standard credential for sex therapy in North America, requiring extensive supervised clinical hours and specialized training.
+            </span>
+          </li>
+          <li>
+            <span class="icon">U</span>
+            <span class="text">
+              <strong>Assistant Professor, University of Utah</strong>
+              Teaching graduate clinicians in clinical sex therapy, trauma, and intersectional, ethically grounded care.
+            </span>
+          </li>
+          <li>
+            <span class="icon">P</span>
+            <span class="text">
+              <strong>PRATI Certified in Ketamine-Assisted Psychotherapy</strong>
+              Trained through the Psychedelic Research and Training Institute for trauma-informed, integrative KAP work.
+            </span>
+          </li>
+          <li>
+            <span class="icon">G</span>
+            <span class="text">
+              <strong>Trained in Gottman Method &amp; EFT</strong>
+              Two of the most well-researched modalities for couples work, with measurable outcomes for connection and intimacy.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== APPROACH ============== -->
+<section class="approach section" id="approach">
+  <div class="container">
+    <div class="approach-head reveal">
+      <span class="eyebrow">Our Approach</span>
+      <h2 class="serif">Three commitments we bring to every <em>session.</em></h2>
+      <p>
+        The work is yours. Our role is to bring tools, presence, and a stubborn refusal to make you smaller than you are.
+      </p>
+    </div>
+    <div class="pillars reveal-stagger">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <h3 class="serif">No shame, ever</h3>
+        <p>You will never be judged for what you want, who you are, what you have done, or what was done to you. Sex-positive is not a slogan here; it is the floor.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <h3 class="serif">Evidence over opinion</h3>
+        <p>Gottman, EFT, trauma-focused CBT, mindfulness-based approaches, and KAP where appropriate. Real modalities with real research, paced to your nervous system.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <h3 class="serif">Whole-person care</h3>
+        <p>Sexual concerns rarely live alone. We work with anxiety, depression, religious trauma, relational patterns, and the body, because the body is where most of this lives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== SERVICES ============== -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="services-head reveal">
+      <h2 class="serif">Services &amp; <em>pricing.</em></h2>
+      <p>Transparent rates, no insurance gatekeeping. Superbills are provided for out-of-network reimbursement.</p>
+    </div>
+    <div class="svc-list reveal-stagger">
+      <div class="svc-row">
+        <div class="svc-num">01</div>
+        <div class="svc-name serif">Individual Sex Therapy</div>
+        <div class="svc-desc">A supportive, paced space to work through desire, identity, body image, trauma, or whatever brought you in. Tailored to your goals.</div>
+        <div class="svc-price">$185<small>50 minutes</small></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-num">02</div>
+        <div class="svc-name serif">Couples Sex Therapy</div>
+        <div class="svc-desc">Gottman Method and Emotionally Focused Therapy for communication, intimacy, desire discrepancy, infidelity recovery, and rebuilding connection.</div>
+        <div class="svc-price">$210<small>50 minutes</small></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-num">03</div>
+        <div class="svc-name serif">Clinical &amp; AASECT Supervision</div>
+        <div class="svc-desc">For clinicians pursuing AASECT certification or seasoned therapists seeking case consultation. Individual or group formats.</div>
+        <div class="svc-price">$165<small>per session</small></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-num">04</div>
+        <div class="svc-name serif">Religious Recovery Group</div>
+        <div class="svc-desc">A confidential group for healing the relational, sexual, and psychological impact of high-demand religious systems and purity culture.</div>
+        <div class="svc-price">Inquire<small>group rates</small></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-num">05</div>
+        <div class="svc-name serif">Ketamine-Assisted Psychotherapy</div>
+        <div class="svc-desc">Trauma-informed KAP for treatment-resistant depression, anxiety, PTSD, and patterns of disconnection. In partnership with licensed prescribers.</div>
+        <div class="svc-price">Inquire<small>by referral</small></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-num">06</div>
+        <div class="svc-name serif">Yoga Nidra, iRest, MBSR</div>
+        <div class="svc-desc">Individualized nervous-system-based sessions for anxiety, sleep, chronic pain, and trauma recovery. Standalone or integrated with therapy.</div>
+        <div class="svc-price">Inquire<small>packages available</small></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-num">07</div>
+        <div class="svc-name serif">Speaking &amp; Workshops</div>
+        <div class="svc-desc">Maria speaks at retreats, professional trainings, and community events on sexual health, religious deconstruction, and clinical sex therapy.</div>
+        <div class="svc-price">Inquire<small>custom rates</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== TESTIMONIALS ============== -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="testimonials-head reveal">
+      <span class="eyebrow" style="color: var(--gold-soft);">What People Are Saying</span>
+      <h2 class="serif">Trusted by clients, colleagues, and the <em>physicians</em> who refer them.</h2>
+      <p>A small selection from clinicians, referring physicians, and clients who have generously offered their words.</p>
+    </div>
+    <div class="testimonial-grid reveal-stagger">
+      <div class="testimonial featured">
+        <span class="quote-mark">&ldquo;</span>
+        <blockquote>
+          Maria is great. I am a physician and I regularly refer patients to her. They have all been very happy with the care they received. We are lucky to have a practitioner this conscientious and knowledgeable in the Salt Lake valley.
+        </blockquote>
+        <cite>
+          <span class="cite-mark">B</span>
+          <span>
+            <span class="cite-name">Dr. William Brant, M.D.</span>
+            <span class="cite-title">Urologist &middot; Men's Sexual Health Utah</span>
+          </span>
+        </cite>
+      </div>
+      <div class="testimonial">
+        <span class="quote-mark">&ldquo;</span>
+        <blockquote>
+          If you are looking for a warm, nonjudgmental therapist, Deep Roots is the place. Maria has a vast clinical background and experience with a variety of issues, but most importantly she is easy to open up to.
+        </blockquote>
+        <cite>
+          <span class="cite-mark">K</span>
+          <span>
+            <span class="cite-name">K.S.</span>
+            <span class="cite-title">Client</span>
+          </span>
+        </cite>
+      </div>
+      <div class="testimonial">
+        <span class="quote-mark">&ldquo;</span>
+        <blockquote>
+          Maria is a dedicated and insightful clinician. She has been a guest trainer with the staff at my clinic and we are better for it. There is not a person in my life I would not refer to her.
+        </blockquote>
+        <cite>
+          <span class="cite-mark">S</span>
+          <span>
+            <span class="cite-name">S.J.</span>
+            <span class="cite-title">Clinical Colleague</span>
+          </span>
+        </cite>
+      </div>
+      <div class="testimonial">
+        <span class="quote-mark">&ldquo;</span>
+        <blockquote>
+          An incredible sex therapist who provides a welcoming space for people to explore and heal. Her treatment is effective and tailored to the individual. I recommend her to family and friends.
+        </blockquote>
+        <cite>
+          <span class="cite-mark">Q</span>
+          <span>
+            <span class="cite-name">Q.P.</span>
+            <span class="cite-title">Referring Therapist</span>
+          </span>
+        </cite>
+      </div>
+      <div class="testimonial">
+        <span class="quote-mark">&ldquo;</span>
+        <blockquote>
+          Maria is so knowledgeable and personable. Her clients are always receiving the best of care, and her colleagues are always learning from her.
+        </blockquote>
+        <cite>
+          <span class="cite-mark">H</span>
+          <span>
+            <span class="cite-name">H.M.</span>
+            <span class="cite-title">Professional Colleague</span>
+          </span>
+        </cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FAQ ============== -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div class="faq-side reveal">
+        <span class="eyebrow">Frequently Asked</span>
+        <h2 class="serif">Before you book, the <em>questions</em> people ask most.</h2>
+        <p>Have something not answered here? Reach out directly. We will get back to you within one business day.</p>
+        <a href="#book" class="btn btn-ghost">Schedule a Free Consultation</a>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary class="faq-q"><span>Do you take insurance?</span><span class="toggle"></span></summary>
+          <div class="faq-a">Deep Roots is a private-pay practice. We provide superbills you can submit to your insurance for out-of-network reimbursement, and many of our clients receive partial coverage that way. Private pay protects your privacy and gives us full freedom over how the work unfolds.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q"><span>Do I need a partner to come to sex therapy?</span><span class="toggle"></span></summary>
+          <div class="faq-a">No. Most of our individual clients come on their own, whether they are partnered, single, dating, or somewhere in between. Sex therapy is about your relationship with your own sexuality first.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q"><span>What happens in the first session?</span><span class="toggle"></span></summary>
+          <div class="faq-a">The first session is a conversation. We learn what brought you in, what you have tried, and what you are hoping for. There is no pressure to share anything you are not ready to share. By the end, you will leave with a clear sense of what working together would look like.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q"><span>Is this confidential?</span><span class="toggle"></span></summary>
+          <div class="faq-a">Yes. Confidentiality is protected by both Utah law and our clinical ethics. The narrow exceptions (such as imminent harm to self or others, or court order) will be reviewed with you in your first session.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q"><span>How long does sex therapy usually take?</span><span class="toggle"></span></summary>
+          <div class="faq-a">It varies. Some concerns resolve in 8 to 12 sessions; others, especially trauma or longer-running relational patterns, are deeper work. We will check in regularly so you always know what we are aiming at and how it is going.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q"><span>I was raised in a high-demand religion. Will you understand my context?</span><span class="toggle"></span></summary>
+          <div class="faq-a">Yes. A meaningful portion of our practice is dedicated to clients healing from purity culture and high-demand religious systems, including (and especially) those with LDS, evangelical, and other conservative faith backgrounds. You will not have to translate yourself here.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q"><span>Do you work with LGBTQIA+ and non-monogamous clients?</span><span class="toggle"></span></summary>
+          <div class="faq-a">Absolutely. Deep Roots is LGBTQIA+ affirming, kink-aware, and welcoming of all relationship structures. You will not be tolerated here. You will be seen.</div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CTA ============== -->
+<section class="cta" id="book">
+  <div class="container">
+    <div class="cta-card reveal">
+      <span class="eyebrow">Ready When You Are</span>
+      <h2 class="serif">Take the next <em>step.</em></h2>
+      <p>Schedule a free 15-minute consultation. No commitment, no paperwork, just a conversation to see if we are the right fit.</p>
+      <div class="cta-actions">
+        <a href="https://maria-skedros.clientsecure.me/contact-widget" class="btn btn-primary">
+          Book a Free Consultation
+          <span class="arrow">&rarr;</span>
+        </a>
+        <a href="mailto:deeprootsut@gmail.com" class="btn btn-ghost">Email Us Directly</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="Deep Roots Psychotherapy" />
+        <div class="name">Deep Roots <em>Psychotherapy</em></div>
+        <p>A private psychotherapy practice in Salt Lake City, Utah, specializing in sex therapy, relationship work, and recovery from religious sexual shame.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>3980 S 700 E, Ste. 22<br />Millcreek, Utah 84107</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reach Out</h4>
+        <ul>
+          <li><a href="mailto:deeprootsut@gmail.com">deeprootsut@gmail.com</a></li>
+          <li><a href="sms:8012303244">Text 801-230-3244</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Maria</a></li>
+          <li><a href="#services">Services &amp; Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#book">Book Now</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Deep Roots Psychotherapy. All rights reserved.</span>
+      <span>Your privacy is protected. We never share or sell client information.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Sticky nav scroll state
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 12) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+});
+
+// Reveal-on-scroll
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.reveal, .reveal-stagger').forEach((el) => io.observe(el));
+
+// FAQ: only one open at a time (optional)
+document.querySelectorAll('.faq-item').forEach((item) => {
+  item.addEventListener('toggle', () => {
+    if (item.open) {
+      document.querySelectorAll('.faq-item').forEach((other) => {
+        if (other !== item) other.removeAttribute('open');
+      });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
